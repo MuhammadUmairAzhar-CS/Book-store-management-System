@@ -1,0 +1,50 @@
+To Kill a Mockingbird, Harper Lee, 880
+1984, George Orwell, 895
+The Great Gatsby, F. Scott Fitzgerald, 870
+Pride and Prejudice, Jane Austen, 885
+The Catcher in the Rye, J.D. Salinger, 900
+The Hobbit, J.R.R. Tolkien, 910
+The Lord of the Rings, J.R.R. Tolkien, 950
+Jane Eyre, Charlotte Brontë, 880
+Wuthering Heights, Emily Brontë, 875
+Little Women, Louisa May Alcott, 890
+Brave New World, Aldous Huxley, 900
+Animal Farm, George Orwell, 880
+Fahrenheit 451, Ray Bradbury, 89
+The Alchemist, Paulo Coelho, 910
+Life of Pi, Yann Martel, 885
+The Kite Runner, Khaled Hosseini, 900
+A Thousand Splendid Suns, Khaled Hosseini, 920
+Midnight’s Children, Salman Rushdie, 940
+The Book Thief, Markus Zusak, 910
+Memoirs of a Geisha, Arthur Golden, 885
+Water for Elephants, Sara Gruen, 880
+Gone with the Wind, Margaret Mitchell, 950
+Slaughterhouse-Five, Kurt Vonnegut, 900
+Catch-22, Joseph Heller, 895
+The Handmaid’s Tale, Margaret Atwood, 910
+The Road, Cormac McCarthy, 925
+Beloved, Toni Morrison, 900
+Song of Solomon, Toni Morrison, 885
+The Color Purple, Alice Walker, 890
+A Tale of Two Cities, Charles Dickens, 875
+Great Expectations, Charles Dickens, 880
+Dracula, Bram Stoker, 900
+Frankenstein, Mary Shelley, 880
+The Odyssey, Homer, 940
+The Iliad, Homer, 930
+Crime and Punishment, Fyodor Dostoevsky, 910
+The Brothers Karamazov, Fyodor Dostoevsky, 950
+War and Peace, Leo Tolstoy, 970
+Anna Karenina, Leo Tolstoy, 940
+Les Misérables, Victor Hugo, 960
+The Count of Monte Cristo, Alexandre Dumas, 940
+The Three Musketeers, Alexandre Dumas, 910
+One Hundred Years of Solitude, Gabriel García Márquez, 950
+Love in the Time of Cholera, Gabriel García Márquez, 920
+The Shadow of the Wind, Carlos Ruiz Zafón, 900
+The Night Circus, Erin Morgenstern, 910
+American Gods, Neil Gaiman, 920
+Coraline, Neil Gaiman, 885
+Neverwhere, Neil Gaiman, 895
+Stardust, Neil Gaiman, 900

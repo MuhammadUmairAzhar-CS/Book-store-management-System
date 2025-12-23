@@ -1,0 +1,50 @@
+It, Stephen King, 950
+The Shining, Stephen King, 940
+Pet Sematary, Stephen King, 920
+Carrie, Stephen King, 910
+Misery, Stephen King, 930
+Doctor Sleep, Stephen King, 925
+Salem’s Lot, Stephen King, 900
+The Stand, Stephen King, 970
+The Haunting of Hill House, Shirley Jackson, 880
+We Have Always Lived in the Castle, Shirley Jackson, 870
+Bird Box, Josh Malerman, 880
+Black Box, Jennifer Egan, 885
+The Silence of the Lambs, Thomas Harris, 900
+Red Dragon, Thomas Harris, 910
+Hannibal, Thomas Harris, 920
+The Exorcist, William Peter Blatty, 900
+Legion, William Peter Blatty, 885
+Rosemary’s Baby, Ira Levin, 880
+The Stepford Wives, Ira Levin, 875
+House of Leaves, Mark Z. Danielewski, 940
+Ghost Story, Peter Straub, 910
+Shadowland, Peter Straub, 900
+The Talisman, Stephen King & Peter Straub, 950
+Doctor Who: Shada, Gareth Roberts, 880
+World War Z, Max Brooks, 895
+Cell, Stephen King, 910
+Revival, Stephen King, 905
+The Girl Next Door, Jack Ketchum, 880
+Off Season, Jack Ketchum, 875
+The Ruins, Scott Smith, 89
+White is for Witching, Helen Oyeyemi, 880
+Coraline, Neil Gaiman, 895
+The Graveyard Book, Neil Gaiman, 900
+Something Wicked This Way Comes, Ray Bradbury, 910
+Fahrenheit 451, Ray Bradbury, 885
+The Birds, Daphne du Maurier, 870
+Rebecca, Daphne du Maurier, 900
+My Cousin Rachel, Daphne du Maurier, 880
+The Lottery, Shirley Jackson, 875
+The Amityville Horror, Jay Anson, 890
+The Girl With All the Gifts, M.R. Carey, 900
+The Fireman, Joe Hill, 910
+NOS4A2, Joe Hill, 925
+Heart-Shaped Box, Joe Hill, 905
+Horns, Joe Hill, 900
+The Cabin at the End of the World, Paul Tremblay, 880
+A Head Full of Ghosts, Paul Tremblay, 885
+The House Next Door, Anne Rivers Siddons, 870
+The Terror, Dan Simmons, 940
+Summer of Night, Dan Simmons, 920

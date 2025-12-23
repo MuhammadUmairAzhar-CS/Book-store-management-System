@@ -1,0 +1,8 @@
+TheWidow,JohnGrisham,157
+BookofLives,MargaretAtwood,142
+ShotReady,StephenCurry,189
+TheOriginalDaughter,JemimahWei,176
+Sleep,HonorJones,133
+TheSlip,LucasSchaefer,198
+FourthWing,RebeccaYarros,165
+Babel,RFKuang,149

@@ -1,0 +1,50 @@
+The Girl with the Dragon Tattoo,Stieg Larsson,1599
+Gone Girl,Gillian Flynn,1399
+The Da Vinci Code,Dan Brown,1690
+Shutter Island,Dennis Lehane,1420
+The Woman in the Window,A.J. Finn,1350
+The Reversal,Michael Connelly,1280
+The Girl on the Train,Paula Hawkins,1450
+Before I Go to Sleep,S.J. Watson,1320
+The Snowman,Jo Nesbø,1500
+The Reacher Experiment,Lee Child,1550
+The Bourne Identity,Robert Ludlum,1600
+The Silence of the Lambs,Thomas Harris,1580
+Dark Places,Gillian Flynn,1300
+The Chestnut Man,Søren Sveistrup,1490
+The Lincoln Lawyer,Michael Connelly,1400
+I Am Watching You,Tess Gerritsen,1380
+Sharp Objects,Gillian Flynn,1340
+The Couple Next Door,Shari Lapena,1290
+The Girl in the Ice,Robert Bryndza,1320
+The Night Manager,John le Carré,1550
+The Dead Zone,Stephen King,1500
+Misery,Stephen King,1450
+The Killing Floor,Lee Child,1520
+The Hunt for Red October,Tom Clancy,1700
+The Hound of the Baskervilles,Arthur Conan Doyle,1200
+The Alienist,Caleb Carr,1500
+Behind Closed Doors,B.A. Paris,1330
+The Black Echo,Michael Connelly,1400
+The Cuckoo’s Calling,Robert Galbraith,1480
+The House Across the Lake,Riley Sager,1370
+The Last House on Needless Street,Catriona Ward,1420
+Final Girls,Riley Sager,1390
+The Outsider,Stephen King,1620
+The Night Fire,Michael Connelly,1550
+The Girl Who Played with Fire,Stieg Larsson,1590
+The Girl Who Kicked the Hornet's Nest,Stieg Larsson,1600
+Red Dragon,Thomas Harris,1480
+The Bone Collector,Jeffery Deaver,1460
+The Reaping,Sarah Clancy,1300
+Origin,Dan Brown,1700
+Angels & Demons,Dan Brown,1650
+The Poet,Michael Connelly,1500
+The Whisper Man,Alex North,1490
+The Guest List,Lucy Foley,1380
+No Exit,Taylor Adams,1350
+The Woman in Cabin 10,Ruth Ware,1330
+The It Girl,Ruth Ware,1390
+The Chestnut Man,Søren Sveistrup,1500
+The Woods,Harlan Coben,1420
+The Silent Patient,Alex Michaelides,1499
